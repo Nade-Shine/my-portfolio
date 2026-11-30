@@ -152,7 +152,16 @@ body {
         justify-content: center;
     }
 
-.about__photo > .about__photo-button img {
+
+    .about__photo > .about__photo-button {
+        width: 200px;
+        height: 200px;
+        border-radius: 30%;
+        overflow: hidden;
+        padding: 0;
+    }
+
+    .about__photo > .about__photo-button img {
         width: 100%;
         height: 100%;
         border-radius: 30%;
