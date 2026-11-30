@@ -132,6 +132,15 @@ body {
         margin: 20px auto;
     }
 
+    .about__photo {
+        align-self: center;
+    }
+
+.about__photo > .about__photo-button {
+        display: block;
+        margin: 0 auto;
+    }
+    
   .work-preview img {
     width: 65px;
     height: 65px;
@@ -140,8 +149,6 @@ body {
     .about__photo-button img {
     width: 200px;
     height: 200px;
-        object-fit: cover;
-        display: block;
 }
 
     .about__content h1 {
